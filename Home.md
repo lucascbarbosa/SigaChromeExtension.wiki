@@ -8,3 +8,4 @@ Here is a following guide that will help you to not crash your computer and get 
 - Go to the [Siga](https://portalaluno.ufrj.br/Portal) website.
 - Enter in your account.
 - Click in the Inscrição de disciplinas button.[]()
+
